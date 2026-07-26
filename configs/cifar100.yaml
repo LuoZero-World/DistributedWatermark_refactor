@@ -1,0 +1,98 @@
+# CIFAR-100 完整实验配置。
+project:
+  root: ..
+
+dataset:
+  name: CIFAR100
+  root: data_all
+  num_classes: 100
+  download: true
+
+runtime:
+  device: auto
+  seed: 666
+  deterministic: true
+  batch_size: 128
+  num_workers: 0
+
+watermark:
+  source_label: 999
+  target_label: 1
+
+train:
+  output_dir: outputs/cifar100/benign
+  pretrain: ""
+  epochs: 50
+  learning_rate: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  milestones: [15, 30, 45]
+  gamma: 0.1
+  test_interval: 10
+  save_interval: 10
+
+trigger:
+  model_path: outputs/cifar100/benign/last.pth
+  other_model_path: ""
+  has_other_model: false
+  guide_image: assets/guides/lena.png
+  guide_scale: 1.0
+  output_dir: outputs/cifar100/trigger
+  collection_batch_size: 512
+  attack_size: 100
+  batch_size: 64
+  steps: 1000
+  asr_bound: 0.7
+  init_cost: 0.000001
+  learning_rate: 0.05
+  min_learning_rate: 0.001
+  guide_pattern_weight_init: 1
+  guide_pattern_weight_final: 10
+  augment: false
+
+embedding:
+  pretrain: outputs/cifar100/benign/last.pth
+  trigger_path: outputs/cifar100/trigger/trigger.pt
+  output_dir: outputs/cifar100/embedded
+  poisoned_rate: 0.001
+  epochs: 20
+  learning_rate: 0.01
+  momentum: 0.9
+  weight_decay: 0.0005
+  milestones: [5, 15]
+  gamma: 0.1
+  test_interval: 4
+  save_interval: 4
+
+distillation:
+  teacher_path: outputs/cifar100/embedded/last.pth
+  output_dir: outputs/cifar100/distillation
+  batch_size: 128
+  epochs: 50
+  learning_rate: 0.001
+  temperature: 7
+  alpha: 0.7
+  save_interval: 10
+
+evaluation:
+  model_path: outputs/cifar100/embedded/last.pth
+  trigger_path: outputs/cifar100/trigger/trigger.pt
+  false_trigger_model_paths: []
+  output_dir: outputs/cifar100/evaluation
+
+collusion:
+  method: average
+  model_paths: []
+  trigger_paths: []
+  detection_threshold: 0.7
+  output_dir: outputs/cifar100/collusion
+
+compression:
+  model_path: outputs/cifar100/embedded/last.pth
+  trigger_path: outputs/cifar100/trigger/trigger.pt
+  pruning_percents: [50, 70, 80, 90]
+  quantization_bits: [3, 4, 5, 6]
+  output_dir: outputs/cifar100/compression
+
+pipeline:
+  report_path: outputs/cifar100/pipeline/report.json

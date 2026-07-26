@@ -1,0 +1,8 @@
+# 运行依赖。PyTorch 建议根据本机 CUDA 版本选择对应安装命令。
+numpy>=1.23
+matplotlib>=3.6
+Pillow>=9.0
+PyYAML>=6.0
+torch>=2.0
+torchvision>=0.15
+tqdm>=4.64

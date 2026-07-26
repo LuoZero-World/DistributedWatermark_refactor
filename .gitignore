@@ -1,0 +1,22 @@
+# 数据集与训练产物体积较大，不提交到 Git。
+data_all/
+outputs/
+checkpoints/
+
+# Python 缓存、测试缓存与本地虚拟环境。
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# IDE 与系统文件。
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.txt
+!requirements.txt
