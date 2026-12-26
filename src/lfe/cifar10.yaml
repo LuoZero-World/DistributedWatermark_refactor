@@ -1,0 +1,10 @@
+dataset: CIFAR10
+version: cifar10-resnet18-may
+min_acc: 0.85
+root: ../DisrtributedWatermark/experiments/CIFAR10
+# 每行依次是副本编号、权重、触发器、引导图、目标类别。引导图相对项目根目录。
+copies:
+  - [flower, CIFAR10_5_21/train/ckpt_epoch_50.pth, CIFAR10_5_21/img.png, assets/guides/flower.png, 1]
+  - [lena, CIFAR10_5_23/train1/ckpt_epoch_50.pth, CIFAR10_5_23/img.png, assets/guides/lena.png, 1]
+  - [dog, CIFAR10_5_27/train/ckpt_epoch_50.pth, CIFAR10_5_27/img.png, assets/guides/dog.jpg, 1]
+  - [kitty, CIFAR10_5_28/train/ckpt_epoch_50.pth, CIFAR10_5_28/img.png, assets/guides/hellokitty.png, 1]

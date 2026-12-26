@@ -1,0 +1,11 @@
+dataset: CIFAR100
+version: cifar100-resnet18-september
+min_acc: 0.65
+root: ../DisrtributedWatermark/experiments/CIFAR100
+# 历史注册表缺失，引导图按触发图推定。只用于派生实验变换。
+copies:
+  - [scene1, CIFAR100_9_5-t2/train1/ckpt_epoch_50.pth, CIFAR100_9_5-t2/img.png, assets/guides/scenary1.jpg, 2]
+  - [baby, CIFAR100_9_5-t2/train2/ckpt_epoch_50.pth, CIFAR100_9_5-t2/img2.png, assets/guides/baby.jpg, 2]
+  - [person1, CIFAR100_9_9-t2/train1/ckpt_epoch_50.pth, CIFAR100_9_9-t2/img.png, assets/guides/people1.jpg, 2]
+  - [person2, CIFAR100_9_9-t2/train2/ckpt_epoch_50.pth, CIFAR100_9_9-t2/img2.png, assets/guides/people2.jpg, 2]
+  - [scene2, CIFAR100_9_9-t2/train3/ckpt_epoch_50.pth, CIFAR100_9_9-t2/img3.png, assets/guides/scenary2.jpg, 2]
