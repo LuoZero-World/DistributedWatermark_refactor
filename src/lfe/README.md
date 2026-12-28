@@ -1,5 +1,9 @@
 # DeepFinger 的抗合谋实验
 
+[复用同一触发器的合谋感知增强实验](MERGE_AWARE.md)
+
+[任务外图像查询集实验](OOD_QUERIES.md)
+
 [查看这次实测结果](RESULTS.md)
 
 [后续研究与实验：独立密钥、通道对齐和黑盒候选筛查](ALIGNMENT.md)
