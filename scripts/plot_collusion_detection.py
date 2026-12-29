@@ -24,7 +24,7 @@ BLOCKWISE_RESULTS = {
     "CIFAR-100": np.array([100, 66.7, 25, 20, 11.1, 9.52, 4.16]),
 }
 
-OUTPUT_DIR = Path(__file__).resolve().parents[1] / "images"
+OUTPUT_DIR = Path(__file__).resolve().parents[1] / "outputs" / "collusion_detection"
 
 OKABE_ITO = {
     "FMNIST": "#0072B2",

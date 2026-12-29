@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1030" viewBox="0 0 900 1030">
+<title>论文组织结构</title>
+<rect width="900" height="1030" fill="white" />
+<rect x="7" y="7" width="886" height="204" fill="white" stroke="#111" stroke-width="2.1" />
+<text x="450" y="43.24" text-anchor="middle" font-family="SimSun" font-size="28" font-weight="bold" fill="#111">第一章　绪论</text>
+<rect x="25" y="57" width="126" height="138" fill="white" stroke="#111" stroke-width="1.6" /><text x="88.0" y="119.5" text-anchor="middle" font-family="SimSun" font-size="24" font-weight="normal" fill="#111">研究背景</text><text x="88.0" y="148.5" text-anchor="middle" font-family="SimSun" font-size="24" font-weight="normal" fill="#111">与意义</text><rect x="160" y="57" width="452" height="138" fill="white" stroke="#111" stroke-width="1.6" /><text x="386" y="91" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="bold" fill="#111">国内外研究现状</text><rect x="170" y="109" width="137" height="70" fill="white" stroke="#111" stroke-width="1.6" /><text x="238.5" y="137" text-anchor="middle" font-family="SimSun" font-size="23" font-weight="normal" fill="#111">神经网络</text><text x="238.5" y="164" text-anchor="middle" font-family="SimSun" font-size="23" font-weight="normal" fill="#111">模型水印</text><rect x="315" y="109" width="138" height="70" fill="white" stroke="#111" stroke-width="1.6" /><text x="384.0" y="137" text-anchor="middle" font-family="SimSun" font-size="23" font-weight="normal" fill="#111">用户指纹</text><text x="384.0" y="164" text-anchor="middle" font-family="SimSun" font-size="23" font-weight="normal" fill="#111">与溯源</text><rect x="461" y="109" width="141" height="70" fill="white" stroke="#111" stroke-width="1.6" /><text x="531.5" y="137" text-anchor="middle" font-family="SimSun" font-size="23" font-weight="normal" fill="#111">模型</text><text x="531.5" y="164" text-anchor="middle" font-family="SimSun" font-size="23" font-weight="normal" fill="#111">抗合谋方法</text><rect x="621" y="57" width="122" height="138" fill="white" stroke="#111" stroke-width="1.6" /><text x="682.0" y="119.5" text-anchor="middle" font-family="SimSun" font-size="24" font-weight="normal" fill="#111">本文</text><text x="682.0" y="148.5" text-anchor="middle" font-family="SimSun" font-size="24" font-weight="normal" fill="#111">研究内容</text><rect x="752" y="57" width="123" height="138" fill="white" stroke="#111" stroke-width="1.6" /><text x="813.5" y="119.5" text-anchor="middle" font-family="SimSun" font-size="24" font-weight="normal" fill="#111">论文</text><text x="813.5" y="148.5" text-anchor="middle" font-family="SimSun" font-size="24" font-weight="normal" fill="#111">组织结构</text><rect x="7" y="224" width="886" height="125" fill="white" stroke="#111" stroke-width="2.1" />
+<text x="450" y="260.24" text-anchor="middle" font-family="SimSun" font-size="28" font-weight="bold" fill="#111">第二章　相关理论基础与问题定义</text>
+<rect x="25" y="275" width="274" height="56" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">相关理论基础</text>
+<rect x="313" y="275" width="274" height="56" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">威胁模型</text>
+<rect x="601" y="275" width="274" height="56" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">模型指纹评价方法</text>
+<rect x="7" y="362" width="886" height="242" fill="white" stroke="#111" stroke-width="2.1" />
+<text x="450" y="398.24" text-anchor="middle" font-family="SimSun" font-size="28" font-weight="bold" fill="#111">第三章　动态模型指纹的嵌入与验证</text>
+<rect x="25" y="411" width="274" height="178" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="443.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="bold" fill="#111">主动指纹嵌入</text>
+<rect x="36" y="457" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="482.5833333333333" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">引导图审核</text>
+<rect x="36" y="499.6666666666667" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="525.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">有界触发器生成</text>
+<rect x="36" y="542.3333333333334" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="567.9166666666667" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">指纹嵌入</text>
+<rect x="313" y="411" width="274" height="178" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="443.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="bold" fill="#111">指纹专属性校准</text>
+<rect x="324" y="457" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="482.5833333333333" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">同源参考池构建</text>
+<rect x="324" y="499.6666666666667" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="525.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">验证触发器校准</text>
+<rect x="324" y="542.3333333333334" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="567.9166666666667" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">水印提取验证</text>
+<rect x="601" y="411" width="274" height="178" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="443.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="bold" fill="#111">实验与分析</text>
+<rect x="612" y="457" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="482.5833333333333" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">外观与自然响应</text>
+<rect x="612" y="499.6666666666667" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="525.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">保真性与鲁棒性</text>
+<rect x="612" y="542.3333333333334" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="567.9166666666667" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">唯一性与可靠性</text>
+<path d="M162 604V642M738 604V642" stroke="#111" stroke-width="2" /><path d="M155 637H169L162 651ZM731 637H745L738 651Z" fill="#111" />
+<text x="450" y="634.92" text-anchor="middle" font-family="SimSun" font-size="24" font-weight="normal" fill="#111">用户副本、验证触发器与同源参考池</text>
+<rect x="7" y="652" width="886" height="242" fill="white" stroke="#111" stroke-width="2.1" />
+<text x="450" y="688.24" text-anchor="middle" font-family="SimSun" font-size="28" font-weight="bold" fill="#111">第四章　模型指纹的抗合谋保护与溯源</text>
+<rect x="25" y="701" width="274" height="178" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="733.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="bold" fill="#111">等价变换与通道对齐</text>
+<rect x="36" y="747" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="772.5833333333334" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">通道置换与正缩放</text>
+<rect x="36" y="789.6666666666666" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="815.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">直接融合的影响</text>
+<rect x="36" y="832.3333333333334" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="162" y="857.9166666666667" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">通道对齐与尺度补偿</text>
+<rect x="313" y="701" width="274" height="178" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="733.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="bold" fill="#111">合谋感知指纹增强</text>
+<rect x="324" y="747" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="772.5833333333334" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">后段判别增强</text>
+<rect x="324" y="789.6666666666666" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="815.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">虚拟合谋校准</text>
+<rect x="324" y="832.3333333333334" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="450" y="857.9166666666667" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">黑盒溯源</text>
+<rect x="601" y="701" width="274" height="178" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="733.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="bold" fill="#111">实验与分析</text>
+<rect x="612" y="747" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="772.5833333333334" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">融合模型可用性</text>
+<rect x="612" y="789.6666666666666" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="815.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">合谋成员识别</text>
+<rect x="612" y="832.3333333333334" width="252" height="34.666666666666664" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="738" y="857.9166666666667" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">消融与适用范围</text>
+<rect x="7" y="907" width="886" height="116" fill="white" stroke="#111" stroke-width="2.1" />
+<text x="450" y="943.24" text-anchor="middle" font-family="SimSun" font-size="28" font-weight="bold" fill="#111">第五章　结论与展望</text>
+<rect x="25" y="958" width="417" height="49" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="233.5" y="990.75" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">主要结论</text>
+<rect x="457" y="958" width="417" height="49" fill="white" stroke="#111" stroke-width="1.6" />
+<text x="665.5" y="990.75" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">后续研究方向</text>
+</svg>
