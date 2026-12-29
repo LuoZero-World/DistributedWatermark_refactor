@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1160" height="526" viewBox="0 0 1160 526"><title>单用户攻击与多用户合谋攻击场景</title><desc>同源副本可能经由不同途径形成可疑模型。分发方只提交查询图像并接收分类标签。</desc>
+<rect width="1160" height="526" fill="white"/>
+<rect x="5" y="5" width="1150" height="516" fill="none" stroke="#161616" stroke-width="2"/>
+<path d="M5 262H661M661 5V521" stroke="#555555" stroke-width="1.5" fill="none" stroke-dasharray="8 6"/>
+<g id="single-user">
+<text x="119" y="49" text-anchor="middle" font-family="SimSun" font-size="28" fill="#161616">单用户攻击</text>
+<g transform="translate(119 137) scale(0.84)">
+<path d="M-84 -31L-28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 -31L-28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 -31L-28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 -51L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 -51L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 0L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 0L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 51L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 51L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<circle cx="-84" cy="-31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-84" cy="31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="-51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="0" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="28" cy="-51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="28" cy="0" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="28" cy="51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="84" cy="-31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="84" cy="31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+</g>
+<text x="119" y="232" text-anchor="middle" font-family="SimSun" font-size="25" fill="#161616">一份授权副本</text>
+<path d="M210 136H255" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path d="M255 61V211M596 61V211" stroke="#161616" stroke-width="1.7" fill="none"/>
+<rect x="299" y="35" width="254" height="52" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="426" y="70" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">原样泄露</text>
+<path d="M255 61H298" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(299 61) rotate(0) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M553 61H595" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(596 61) rotate(0) scale(0.85)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<rect x="299" y="110" width="254" height="52" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="426" y="145" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">微调、剪枝或量化</text>
+<path d="M255 136H298" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(299 136) rotate(0) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M553 136H595" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(596 136) rotate(0) scale(0.85)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<rect x="299" y="185" width="254" height="52" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="426" y="220" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">提取替代模型</text>
+<path d="M255 211H298" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(299 211) rotate(0) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M553 211H595" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(596 211) rotate(0) scale(0.85)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M596 136H745V198" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(745 199) rotate(90) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+</g>
+<g id="collusion">
+<text x="133" y="306" text-anchor="middle" font-family="SimSun" font-size="28" fill="#161616">多用户合谋攻击</text>
+<g transform="translate(119 353) scale(0.51)">
+<path d="M-84 -31L-28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 -31L-28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 -31L-28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 -51L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 -51L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 0L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 0L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 51L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 51L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<circle cx="-84" cy="-31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-84" cy="31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="-51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="0" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="28" cy="-51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="28" cy="0" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="28" cy="51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="84" cy="-31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="84" cy="31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+</g>
+<g transform="translate(119 435) scale(0.51)">
+<path d="M-84 -31L-28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 -31L-28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 -31L-28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-84 31L-28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 -51L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 -51" stroke="#a42923" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 0" stroke="#a42923" stroke-width="1.38" fill="none"/>
+<path d="M-28 0L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 -51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 0" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M-28 51L28 51" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 -51L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 -51L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 0L84 -31" stroke="#a42923" stroke-width="1.38" fill="none"/>
+<path d="M28 0L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 51L84 -31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<path d="M28 51L84 31" stroke="#161616" stroke-width="1.38" fill="none"/>
+<circle cx="-84" cy="-31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-84" cy="31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="-51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="-28" cy="0" r="14" fill="#f3d7d4" stroke="#a42923" stroke-width="2"/>
+<circle cx="-28" cy="51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="28" cy="-51" r="14" fill="#f3d7d4" stroke="#a42923" stroke-width="2"/>
+<circle cx="28" cy="0" r="14" fill="#f3d7d4" stroke="#a42923" stroke-width="2"/>
+<circle cx="28" cy="51" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+<circle cx="84" cy="-31" r="14" fill="#f3d7d4" stroke="#a42923" stroke-width="2"/>
+<circle cx="84" cy="31" r="14" fill="white" stroke="#161616" stroke-width="2"/>
+</g>
+<text x="133" y="503" text-anchor="middle" font-family="SimSun" font-size="25" fill="#161616">多份同源副本</text>
+<path d="M255 342V438M596 342V438" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path d="M178 353H208V435H178" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path d="M208 394H254" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(255 394) rotate(0) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<rect x="299" y="316" width="254" height="52" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="426" y="351" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">直接融合</text>
+<path d="M255 342H298" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(299 342) rotate(0) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M553 342H595" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(596 342) rotate(0) scale(0.85)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<rect x="299" y="412" width="254" height="52" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="426" y="447" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">通道对齐后融合</text>
+<path d="M255 438H298" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(299 438) rotate(0) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M553 438H595" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(596 438) rotate(0) scale(0.85)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M596 390H745V326" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(745 325) rotate(-90) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<text x="826" y="380" text-anchor="middle" font-family="SimSun" font-size="24" fill="#555555">重估统计量</text>
+<text x="826" y="415" text-anchor="middle" font-family="SimSun" font-size="23" fill="#555555">（可选）</text>
+</g>
+<g id="black-box">
+<rect x="680" y="200" width="130" height="124" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="745" y="248" text-anchor="middle" font-family="SimSun" font-size="29" fill="#161616">可疑</text>
+<text x="745" y="288" text-anchor="middle" font-family="SimSun" font-size="29" fill="#161616">模型</text>
+<rect x="1000" y="200" width="133" height="124" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="1066" y="272" text-anchor="middle" font-family="SimSun" font-size="29" fill="#161616">分发方</text>
+<path d="M1000 232H811" stroke="#a42923" stroke-width="1.7" fill="none"/>
+<path transform="translate(810 232) rotate(180) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#a42923"/>
+<text x="905" y="212" text-anchor="middle" font-family="SimSun" font-size="26" fill="#a42923">查询图像</text>
+<path d="M810 292H999" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(1000 292) rotate(0) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<text x="905" y="331" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">分类标签</text>
+<text x="910" y="50" text-anchor="middle" font-family="SimSun" font-size="28" fill="#161616">黑盒验证</text>
+<rect x="997" y="89" width="139" height="53" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="1066" y="125" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">登记凭证</text>
+<path d="M1066 142V199" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(1066 200) rotate(90) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<path d="M1066 324V413" stroke="#161616" stroke-width="1.7" fill="none"/>
+<path transform="translate(1066 414) rotate(90) scale(1)" d="M0 0L-14 -5L-14 5Z" fill="#161616"/>
+<text x="1000" y="384" text-anchor="middle" font-family="SimSun" font-size="24" fill="#161616">统计响应</text>
+<rect x="997" y="415" width="139" height="57" fill="none" stroke="#161616" stroke-width="1.7"/>
+<text x="1066" y="452" text-anchor="middle" font-family="SimSun" font-size="26" fill="#161616">候选用户</text>
+</g>
+</svg>

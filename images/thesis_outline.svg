@@ -28,14 +28,12 @@
 <text x="837.5" y="179.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">构</text>
 <rect x="7" y="224" width="886" height="125" fill="white" stroke="#111" stroke-width="2.1"/>
 <text x="450" y="260.24" text-anchor="middle" font-family="SimSun" font-size="28" font-weight="bold" fill="#111">第二章　相关理论基础与问题定义</text>
-<rect x="25" y="275" width="202" height="56" fill="white" stroke="#111" stroke-width="1.6"/>
-<text x="126" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">相关理论基础</text>
-<rect x="241" y="275" width="202" height="56" fill="white" stroke="#111" stroke-width="1.6"/>
-<text x="342" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">动态模型分发</text>
-<rect x="457" y="275" width="202" height="56" fill="white" stroke="#111" stroke-width="1.6"/>
-<text x="558" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">威胁模型</text>
-<rect x="673" y="275" width="202" height="56" fill="white" stroke="#111" stroke-width="1.6"/>
-<text x="774" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">指纹评价方法</text>
+<rect x="25" y="275" width="274" height="56" fill="white" stroke="#111" stroke-width="1.6"/>
+<text x="162" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">相关理论基础</text>
+<rect x="313" y="275" width="274" height="56" fill="white" stroke="#111" stroke-width="1.6"/>
+<text x="450" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">威胁模型</text>
+<rect x="601" y="275" width="274" height="56" fill="white" stroke="#111" stroke-width="1.6"/>
+<text x="738" y="311.25" text-anchor="middle" font-family="SimSun" font-size="25" font-weight="normal" fill="#111">模型指纹评价方法</text>
 <rect x="7" y="362" width="886" height="242" fill="white" stroke="#111" stroke-width="2.1"/>
 <text x="450" y="398.24" text-anchor="middle" font-family="SimSun" font-size="28" font-weight="bold" fill="#111">第三章　动态模型指纹的嵌入与验证</text>
 <rect x="25" y="411" width="274" height="178" fill="white" stroke="#111" stroke-width="1.6"/>
